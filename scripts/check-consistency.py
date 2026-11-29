@@ -5,6 +5,7 @@
    "More:" line under whoami, etc.) must list shared commands in the same order.
 2. Cache busting: a css/js file with uncommitted changes needs its ?v= bumped in index.html,
    or browsers keep the old copy.
+3. Project summary lines (<p class="tldr">): every item starts with a capital letter (or a digit).
 """
 import re, sys, itertools, pathlib, subprocess
 
@@ -37,6 +38,13 @@ for (la, a), (lb, b) in itertools.combinations(groups, 2):
             f"Command order mismatch: line {la} has {shared}, "
             f"line {lb} has {[x for x in b if x in a]}. Make them match."
         )
+
+# Project summary lines: every item starts with a capital (digits and symbols are fine).
+for m in re.finditer(r'<p class="tldr">(.*?)</p>', html, re.S):
+    line = html.count("\n", 0, m.start()) + 1
+    for item in re.findall(r'<span>(.*?)</span>', m.group(1)):
+        if item[:1].islower():
+            problems.append(f"Line {line}: summary item '{item}' should start with a capital letter.")
 
 def git(*args):
     return subprocess.run(["git", "-C", str(root), *args], capture_output=True, text=True, encoding="utf-8").stdout

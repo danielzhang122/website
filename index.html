@@ -186,7 +186,7 @@
 
       <article data-id="quadruped">
         <h3>Quadruped Robot &amp; Locomotion Sim</h3>
-        <p class="tldr"><span>12-DOF quadruped ·</span> <span>trot gait in MuJoCo ·</span> <span>first custom PCB (KiCad)</span></p>
+        <p class="tldr"><span>12-DOF quadruped ·</span> <span>Trot gait in MuJoCo ·</span> <span>First custom PCB (KiCad)</span></p>
         <p>A 12-servo, 3D-printable quadruped designed in Fusion 360, exported to URDF and simulated in MuJoCo. A trot gait controller makes it stand, walk and turn in place. The hardware mode (servos through a PCA9685 board on a Raspberry Pi) is written and tested against a fake servo board, but waits for the first build. It walks perfectly in simulation, where friction always behaves.</p>
         <p>I also designed my first PCB in KiCad, a carrier board for the Pi: battery protection and monitoring, separate 5 V rails for the servos and the Pi, and an on-board PCA9685 for all 12 servos. It's routed and DRC clean but not ordered yet. Being my first board, it has flaws, like loose placement and overly long traces. The CAD shown is an older revision, so next up is redesigning the electronics holder to fit the board.</p>
         <p class="tags">Python, MuJoCo, Fusion 360, KiCad, Raspberry Pi <a href="https://github.com/danielzhang122/quadruped-robot" target="_blank" rel="noopener noreferrer">Repo</a></p>
@@ -269,7 +269,7 @@
 
       <article data-id="daniellm">
         <h3>daniellm — Language Model From Scratch</h3>
-        <p class="tldr"><span>98M-parameter GPT ·</span> <span>trained on 4.5B tokens ·</span> <span>cites Wikipedia sources</span></p>
+        <p class="tldr"><span>98M-parameter GPT ·</span> <span>Trained on 4.5B tokens ·</span> <span>Cites Wikipedia sources</span></p>
         <p>"Know your enemy and know yourself," said Sun Tzu, so I'm building the enemy myself: a GPT-style language model trained from scratch on my own PC. The first, 34 million parameters, wrote confident nonsense. The second, 98 million, read 4.5 billion tokens of Wikipedia and then educational web pages, and now looks things up before it answers: it searches an offline copy of all 6.5 million Wikipedia articles and cites the passage it used. On my test questions it gets 8 in 13 right, admits it doesn't know on 2, and confidently botches the rest. Next: writing backpropagation by hand.</p>
         <p class="tags">Python, PyTorch, Hugging Face Tokenizers, SQLite, RTX 4070 Ti <a href="https://github.com/danielzhang122/daniel-lm" target="_blank" rel="noopener noreferrer">Repo</a></p>
         <div class="thumb-row">
@@ -298,8 +298,8 @@
 
       <article data-id="label-tracker">
         <h3>SBWRS Shipping Label Tracker</h3>
-        <p class="tldr"><span>Shipping tracker for a nuclear build ·</span> <span>automatic log cross-check</span></p>
-        <p>The SBWRS is a one-of-a-kind machine for retrieving radioactive waste at CNL's Whiteshell Laboratories in Manitoba, built in Ontario and shipped there truck by truck. Part of my job is making sure every piece ships correctly. After one too many surprises from Word labels and an Excel log that rarely agreed, I built a shared tracker to settle the argument: it syncs the log, cross-references every label, flags what disagrees and prints labels and manifests. Manitoba is a long way to drive to find a typo. Screenshots use dummy data.</p>
+        <p class="tldr"><span>Eclipse Automation ·</span> <span>Nuclear shipping tracker</span></p>
+        <p>The SBWRS is a one-of-a-kind machine for retrieving radioactive waste at CNL's Whiteshell Laboratories. It was built and tested in Ontario, then taken apart, shipped to Manitoba truck by truck and put back together there. Part of my job at Eclipse Automation is making sure every piece ships correctly. After one too many surprises from Word labels and an Excel log that rarely agreed, I built a shared tracker to settle the argument: it syncs the log, cross-references every label, flags what disagrees and prints labels and manifests. Manitoba is a long way to drive to find a typo. Screenshots use dummy data.</p>
         <p class="tags">JavaScript, Supabase (PostgreSQL), Power Automate, Cloudflare <a href="https://www.cnl.ca/one-of-a-kind-waste-retrieval-system-to-ramp-up-decommissioning-at-whiteshell-laboratories/" target="_blank" rel="noopener noreferrer">About the SBWRS</a></p>
         <div class="thumb-row">
           <figure class="thumb" style="--ar: 1.6">
@@ -334,7 +334,7 @@
 
       <article>
         <h3>Globe Ghost — iOS GPS Simulator</h3>
-        <p class="tldr"><span>Simulates iPhone GPS for app testing ·</span> <span>scripted routes ·</span> <span>geofence tester</span></p>
+        <p class="tldr"><span>Simulates iPhone GPS for app testing ·</span> <span>Scripted routes ·</span> <span>Geofence tester</span></p>
         <p>Simulates an iPhone's reported location, not just its IP address like a VPN does, for testing location-aware apps. Includes a live map, scripted routes and a geofence tester.</p>
         <p class="tags">Python, pymobiledevice3, OpenStreetMap <a href="https://github.com/danielzhang122/globe-ghost" target="_blank" rel="noopener noreferrer">Repo</a></p>
         <figure class="thumb" style="--ar: 1.647">
@@ -346,7 +346,7 @@
 
       <article data-id="resume-sync">
         <h3>Résumé Sync Pipeline</h3>
-        <p class="tldr"><span>Weekly AI-proposed résumé edits ·</span> <span>human-reviewed ·</span> <span>CI enforces one page</span></p>
+        <p class="tldr"><span>Weekly AI-proposed résumé edits ·</span> <span>Human-reviewed ·</span> <span>CI enforces one page</span></p>
         <p>Updating my résumé got tedious, so I spent far too long automating it. Every Monday a script checks my repos, an AI agent proposes source-backed edits, and GitHub Actions makes sure it still compiles on one page. I review everything before merging. The repo's public now, so you can watch me reword the same bullet eleven times.</p>
         <p class="tags">Python, GitHub Actions, LaTeX, Claude Code <a href="https://github.com/danielzhang122/resume-sync" target="_blank" rel="noopener noreferrer">Repo</a></p>
         <figure class="thumb" style="--ar: 2.308">
@@ -370,7 +370,7 @@
 
       <article data-id="suspension">
         <h3>Double Wishbone Suspension (Concept)</h3>
-        <p class="tldr"><span>SolidWorks kinematics ·</span> <span>camber vs. wheel travel ·</span> <span>Chem-E-Car 2026–27</span></p>
+        <p class="tldr"><span>SolidWorks kinematics ·</span> <span>Camber vs. wheel travel ·</span> <span>Chem-E-Car 2026–27</span></p>
         <p>Proof-of-concept double wishbone geometry in SolidWorks for McMaster Chem-E-Car's 2026–2027 season. Nothing is built yet: the point was to work out the kinematics and see how camber changes as the wheel moves through its travel. Whether any of that keeps a 500 mL payload from sloshing over a 33 m run is a question for the real car.</p>
         <p class="tags">SolidWorks, Kinematics, Vehicle Dynamics</p>
         <figure class="thumb" style="--ar: 1.183">
