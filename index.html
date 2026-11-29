@@ -296,6 +296,30 @@
         </div>
       </article>
 
+      <article data-id="label-tracker">
+        <h3>SBWRS Shipping Label Tracker</h3>
+        <p class="tldr"><span>Shipping tracker for a nuclear build ·</span> <span>automatic log cross-check</span></p>
+        <p>The SBWRS is a one-of-a-kind machine for retrieving radioactive waste at CNL's Whiteshell Laboratories in Manitoba, built in Ontario and shipped there truck by truck. Part of my job is making sure every piece ships correctly. After one too many surprises from Word labels and an Excel log that rarely agreed, I built a shared tracker to settle the argument: it syncs the log, cross-references every label, flags what disagrees and prints labels and manifests. Manitoba is a long way to drive to find a typo. Screenshots use dummy data.</p>
+        <p class="tags">JavaScript, Supabase (PostgreSQL), Power Automate, Cloudflare <a href="https://www.cnl.ca/one-of-a-kind-waste-retrieval-system-to-ramp-up-decommissioning-at-whiteshell-laboratories/" target="_blank" rel="noopener noreferrer">About the SBWRS</a></p>
+        <div class="thumb-row">
+          <figure class="thumb" style="--ar: 1.6">
+            <img src="images/sbwrs-dashboard.webp" width="1600" height="1000" loading="lazy" data-lightbox
+                 alt="SBWRS Label Tracker dashboard: label totals, items sent and not shipped, trucks shipped, issues to check, and a progress-by-system table" data-title="Dashboard"
+                 data-caption="Labels sent and still to ship, per system, plus the issues waiting to be checked.">
+          </figure>
+          <figure class="thumb" style="--ar: 1.6">
+            <img src="images/sbwrs-labels.webp" width="1600" height="1000" loading="lazy" data-lightbox
+                 alt="SBWRS Label Tracker label list: searchable table of labels with description, drawing number, weight, truck and status" data-title="Label list"
+                 data-caption="Search and filter every label by system, truck, status or issue.">
+          </figure>
+          <figure class="thumb" style="--ar: 1.6">
+            <img src="images/sbwrs-issues.webp" width="1600" height="1000" loading="lazy" data-lightbox
+                 alt="SBWRS Label Tracker issues page listing labels whose weight or drawing number disagrees with the Excel shipping log" data-title="Issues"
+                 data-caption="Where a label and the Excel log disagree, with one-click fixes.">
+          </figure>
+        </div>
+      </article>
+
       <article>
         <h3>Vision-Guided 2-DOF Robotic Arm</h3>
         <p class="tldr"><span>Built in 12 hours ·</span> <span>OpenCV hand tracking ·</span> <span>ESP32 over UDP</span></p>
