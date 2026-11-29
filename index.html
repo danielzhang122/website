@@ -99,6 +99,23 @@
   <script src="js/fisheye.js?v=20261119-30" defer></script>
   <!-- Plays a randomly picked ASCII Magic piece (MIT) as page text at the top of the console. -->
   <script type="module" src="js/chrome.js?v=20261116-4"></script>
+  <!-- Cloudflare Web Analytics. Visit ?notrack once in a browser to stop counting your own visits there (?track undoes it). Only loads on zhangdz.ca, so local previews don't count. -->
+  <script>
+    (function () {
+      var q = location.search, off = false;
+      try {
+        if (/[?&]notrack\b/.test(q)) localStorage.setItem('notrack', '1');
+        if (/[?&]track\b/.test(q)) localStorage.removeItem('notrack');
+        off = localStorage.getItem('notrack') === '1';
+      } catch (e) {}
+      if (off || !/(^|\.)zhangdz\.ca$/.test(location.hostname)) return;
+      var s = document.createElement('script');
+      s.type = 'module';
+      s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+      s.setAttribute('data-cf-beacon', '{"token": "8ee2222834b5491cb959b420740417a8"}');
+      document.head.appendChild(s);
+    })();
+  </script>
 </head>
 <body>
 
