@@ -4,7 +4,7 @@
       {
         "matcher": "Edit|Write|MultiEdit|Bash",
         "hooks": [
-          { "type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/check-consistency.py\"" }
+          { "type": "command", "command": "python \"$CLAUDE_PROJECT_DIR/scripts/check-consistency.py\"" }
         ]
       }
     ]

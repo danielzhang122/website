@@ -9,7 +9,7 @@
 import re, sys, itertools, pathlib, subprocess
 
 root = pathlib.Path(__file__).resolve().parent.parent
-html = (root / "index.html").read_text()
+html = (root / "index.html").read_text(encoding="utf-8")
 problems = []
 
 # Group data-run buttons by their containing <nav> or <p> element.
@@ -21,7 +21,7 @@ for m in re.finditer(r'<(nav|p)\b[^>]*>(.*?)</\1>', html, re.S):
         groups.append((line, runs))
 
 # The help listing follows the order of COMMANDS in js/terminal.js; check it against the page's lists too.
-js = (root / "js/terminal.js").read_text()
+js = (root / "js/terminal.js").read_text(encoding="utf-8")
 cmds = re.search(r"const COMMANDS = \{(.*?)\n  \};", js, re.S)
 if cmds:
     groups.append(("js/terminal.js COMMANDS (help)", re.findall(r"^\s{4}(\w+):", cmds.group(1), re.M)))
@@ -39,7 +39,7 @@ for (la, a), (lb, b) in itertools.combinations(groups, 2):
         )
 
 def git(*args):
-    return subprocess.run(["git", "-C", str(root), *args], capture_output=True, text=True).stdout
+    return subprocess.run(["git", "-C", str(root), *args], capture_output=True, text=True, encoding="utf-8").stdout
 
 head_html = git("show", "HEAD:index.html")
 for path, ver in re.findall(r'(?:href|src)="((?:css|js)/[^"?]+)\?v=([^"]+)"', html):
