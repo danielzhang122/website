@@ -90,10 +90,10 @@
 :root {
   --bg: #0b0b0b;
   /* Text a step softer than full white. Contrast on --bg: --bright 13:1, --ink 9.9:1,
-     --dim 5.2:1 (above the WCAG AA minimum of 4.5:1 for body text). */
+     --dim 4.7:1 (above the WCAG AA minimum of 4.5:1 for body text). */
   --ink: #b8b8b8;
   --bright: #d2d2d2;
-  --dim: #747474;
+  --dim: #7c7c7c;
   --line: #262626;
   --accent: #e5484d;
 
@@ -142,7 +142,7 @@ html.sh-blue:not(.no-retro) {
    children inherit the in-between value each frame. */
 @property --ink { syntax: '<color>'; inherits: true; initial-value: #b8b8b8; }
 @property --bright { syntax: '<color>'; inherits: true; initial-value: #d2d2d2; }
-@property --dim { syntax: '<color>'; inherits: true; initial-value: #747474; }
+@property --dim { syntax: '<color>'; inherits: true; initial-value: #7c7c7c; }
 html.sh-fade { transition: --ink 1.5s ease, --bright 1.5s ease, --dim 1.5s ease; }
 
 
@@ -790,8 +790,6 @@ article > * + * { margin-top: var(--gap-s); }
 .thumbs figure:not(html.fx-live :is(#console, #shortcuts) *):hover figcaption,
 .thumbs figure.fx-hover figcaption { color: var(--accent); }
 
-.thumbs .fit-whole { object-fit: contain; }
-
 /* Art shows each piece whole: one row height, natural widths, like a photo strip. */
 .thumbs.whole > :is(img, video) {
   width: auto;
@@ -852,8 +850,7 @@ button.cmd + button.cmd { margin-left: 1.5ch; }
 
 .no-js #gate,
 .no-js #console,
-.no-js #shortcuts,
-.no-js .js-only { display: none; }
+.no-js #shortcuts { display: none; }
 
 .no-js #content {
   max-width: calc(var(--column) + 2 * var(--gutter));
@@ -904,6 +901,8 @@ button.cmd + button.cmd { margin-left: 1.5ch; }
   bottom: 1.25rem;
   color: var(--dim);
 }
+
+.gate-hint:hover { color: var(--accent); }
 
 /* Touchscreens have no Esc key: show the tap wording instead. */
 .gate-hint .hint-touch { display: none; }

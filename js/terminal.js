@@ -271,10 +271,14 @@
     copy.removeAttribute('data-cmd');
     copy.dataset.from = name;   // lets clear find the whoami it keeps
     copy.classList.add('output');
-    // Videos in #content stay idle; printed copies play.
-    copy.querySelectorAll('video').forEach((video) => { video.autoplay = true; });
+    // Videos in #content stay idle; printed copies play. With reduced motion they show their first
+    // frame and only play in the viewer, when opened.
+    copy.querySelectorAll('video').forEach((video) => {
+      if (reduceMotion) video.preload = 'metadata';
+      else video.autoplay = true;
+    });
     await reveal(copy);
-    copy.querySelectorAll('video').forEach((video) => videoObserver.observe(video));
+    if (!reduceMotion) copy.querySelectorAll('video').forEach((video) => videoObserver.observe(video));
   }
 
   // Once the page has loaded, fetch the photos into the browser cache, so a printed section shows
@@ -1074,7 +1078,7 @@
       pastIndex = Math.max(0, Math.min(past.length, pastIndex + (e.key === 'ArrowUp' ? -1 : 1)));
       input.value = past[pastIndex] ?? '';
       input.setSelectionRange(input.value.length, input.value.length);
-    } else if (e.key === 'Tab') {
+    } else if (e.key === 'Tab' && !e.shiftKey) {   // Shift+Tab still leaves the prompt
       e.preventDefault();
       const start = input.value.trim().toLowerCase();
       if (!start || start === tabHint) {

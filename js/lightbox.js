@@ -103,6 +103,14 @@
       if (e.key === 'Escape') close();
       else if (e.key === 'ArrowRight') show(index + 1);
       else if (e.key === 'ArrowLeft') show(index - 1);
+      else if (e.key === 'Tab') {
+        // aria-modal: Tab stays on the viewer's own controls, not the page behind it.
+        e.preventDefault();
+        const stops = [...box.querySelectorAll('button, a')].filter((el) => !el.hidden);
+        const at = stops.indexOf(document.activeElement);
+        const to = at < 0 && e.shiftKey ? -1 : at + (e.shiftKey ? -1 : 1);
+        stops.at(to % stops.length)?.focus();
+      }
       return;
     }
     if ((e.key === 'Enter' || e.key === ' ') && document.activeElement) {
