@@ -370,11 +370,11 @@
       <article data-id="resume-sync">
         <h3>Résumé Sync Pipeline</h3>
         <p class="tldr"><span>Weekly AI-proposed résumé edits ·</span> <span>Human-reviewed ·</span> <span>CI enforces one page</span></p>
-        <p>Updating my résumé got tedious, so I spent far too long automating it. Every Monday a script checks my repos, an AI agent proposes source-backed edits, and GitHub Actions makes sure it still compiles on one page. I review everything before merging. The repo's public now, so you can watch me reword the same bullet eleven times.</p>
-        <p class="tags">Python, GitHub Actions, LaTeX, Claude Code <a href="https://github.com/danielzhang122/resume-sync" target="_blank" rel="noopener noreferrer">Repo</a></p>
+        <p>Updating my résumé got tedious, so I spent far too long automating it. Every Monday a script checks my repos, an AI agent proposes source-backed edits, and GitHub Actions makes sure it still compiles on one page. I review everything before merging.</p>
+        <p class="tags">Python, GitHub Actions, LaTeX, Claude Code</p>
         <figure class="thumb" style="--ar: 2.308">
           <img src="images/resume-sync-diagram.svg" width="1200" height="520" loading="lazy" data-lightbox
-               alt="Pipeline diagram: a weekly schedule runs check.py, which stops if nothing changed; otherwise an agent reviews the diffs, edits resume.tex on a new branch, a GitHub Action builds the PDF and, if it runs over one page, sends it back to the agent to rewrite and retry; once it passes, a pull request shows each edit with its source commit, I review and merge, and the next run opens a website PR with the new PDF, which I merge. My project work during the week becomes the next Monday's input" data-title="Résumé Sync Pipeline" data-repo="https://github.com/danielzhang122/resume-sync"
+               alt="Pipeline diagram: a weekly schedule runs check.py, which stops if nothing changed; otherwise an agent reviews the diffs, edits resume.tex on a new branch, a GitHub Action builds the PDF and, if it runs over one page, sends it back to the agent to rewrite and retry; once it passes, a pull request shows each edit with its source commit, I review and merge, and the next run opens a website PR with the new PDF, which I merge. My project work during the week becomes the next Monday's input" data-title="Résumé Sync Pipeline"
                data-caption="Grey steps run on their own. Red ones are me: nothing reaches the résumé or this site until I merge.">
         </figure>
       </article>
@@ -518,7 +518,7 @@
         </figure>
         <figure>
           <img src="images/subtitle-sync.webp" loading="lazy" data-lightbox
-               alt="A scene from the open movie Tears of Steel, two people arguing on a canal bridge, with a subtitle line timed to the dialogue" data-title="subtitle-sync" data-repo="https://github.com/danielzhang122/subtitle-sync"
+               alt="A scene from the open movie Tears of Steel, two people arguing on a canal bridge, with a subtitle line timed to the dialogue" data-title="subtitle-sync"
                data-caption="I got fed up watching Breaking Bad because the subtitles were either wrong or misaligned, so I built a Firefox extension that finds the right ones and syncs them to the audio. Film: Tears of Steel, (CC) Blender Foundation, CC BY 3.0.">
           <figcaption>subtitle-sync</figcaption>
         </figure>
@@ -564,7 +564,7 @@
       </div>
       <div class="row">
         <span class="key">Software</span>
-        <p>Python (OpenCV), C / C++, SQL (DuckDB), MATLAB / Simulink, Julia, SMath, Maple, Power Automate <a href="https://github.com/danielzhang122/junk-drawer" target="_blank" rel="noopener noreferrer">Misc scripts</a></p>
+        <p>Python (OpenCV), C / C++, SQL (DuckDB), MATLAB / Simulink, Julia, SMath, Maple, Power Automate</p>
       </div>
       <div class="row">
         <span class="key">Industry</span>
