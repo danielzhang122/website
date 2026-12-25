@@ -319,6 +319,31 @@
         </div>
       </article>
 
+      <article data-id="geomaker">
+        <h3>GeoMaker</h3>
+        <p class="tldr"><span>Procedural planet &amp; climate sim ·</span> <span>Tectonics to ecosystems &amp; trade ·</span> <span>In-browser via Pyodide &amp; WASM</span></p>
+        <p>A procedural planetary simulator built with my friend Peter, combining geoscience, climatology, ecology, and evolutionary biology. GeoMaker models interconnected cause-and-effect relationships: planetary mass determines gravity, gravity influences atmospheric retention, tectonic movement builds mountains that redirect rainfall, and climate shapes biomes, species evolution, and resource distribution.</p>
+        <p>Rather than inventing arbitrary features, GeoMaker derives worlds from their underlying conditions. Users can define a climate and work backwards to the geography that produces it, or introduce tectonic faults and explore 200 million years of planetary evolution. Runs locally in Python or in-browser using Pyodide and Rust WebAssembly, with an interactive Three.js globe.</p>
+        <p class="tags">Python, NumPy, Rust (WASM), Pyodide, Three.js <a href="https://geomaker-worlds.pages.dev" target="_blank" rel="noopener noreferrer">Live App</a> <a href="https://github.com/ouchakovpeter/GeoMaker" target="_blank" rel="noopener noreferrer">Repo</a></p>
+        <div class="thumb-row">
+          <figure class="thumb" style="--ar: 1.6">
+            <img src="images/geomaker-climates.webp" width="1600" height="1000" loading="lazy" data-lightbox
+                 alt="GeoMaker showing a generated planet's Köppen climate zones across continents and islands, with fault controls on the left and planet settings on the right" data-title="Köppen climate simulation"
+                 data-caption="Climates simulated from plate tectonics, mountain rain shadows, winds and ocean currents.">
+          </figure>
+          <figure class="thumb" style="--ar: 1.6">
+            <img src="images/geomaker-globe.webp" width="1600" height="1000" loading="lazy" data-lightbox
+                 alt="GeoMaker Three.js 3D globe view showing a planet in satellite colours with raised mountain relief, polar ice cap, atmosphere glow and starfield" data-title="Interactive 3D globe"
+                 data-caption="Satellite view wrapped onto a Three.js globe with 3D terrain relief and polar ice.">
+          </figure>
+          <figure class="thumb" style="--ar: 1.6">
+            <img src="images/geomaker-routes.webp" width="1600" height="1000" loading="lazy" data-lightbox
+                 alt="GeoMaker travel routes view showing yellow shipping lanes following ocean currents, blue river routes, red overland paths, numbered settlements and estimated journey times" data-title="Travel routes and ocean currents"
+                 data-caption="Overland, river and sea routes computed from terrain, rivers, prevailing winds and ocean currents.">
+          </figure>
+        </div>
+      </article>
+
       <article data-id="label-tracker">
         <h3>SBWRS Shipping Label Tracker</h3>
         <p class="tldr"><span>Eclipse Automation ·</span> <span>Nuclear shipping tracker</span></p>
